@@ -22,8 +22,8 @@
 
 .sheet-shadowdark-page {
   position: relative;
-  width: 1920px;
-  height: 1236px;
+  width: 1280px;
+  height: 824px;
 /*  background-image: url("https://github.com/Sparhawk-lab/Roll20/blob/main/Shadowdark/Character%20Sheet/shadowdark-character-sheet.png?raw=true");*/
   background-image: url("https://raw.githubusercontent.com/Sparhawk-lab/Roll20/main/Shadowdark/Character%20Sheet/shadowdark-character-sheet.png");
 /*  background-image: url("https://cdn.jsdelivr.net/gh/Sparhawk-lab/Roll20@main/Shadowdark/Character%20Sheet/shadowdark-character-sheet.png");*/
