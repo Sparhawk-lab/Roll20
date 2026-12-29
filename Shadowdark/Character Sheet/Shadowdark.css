@@ -1,1 +1,119 @@
+/* ShadowDark - custom Roll20 character sheet
+   Background image: replace SHADOWDARK_BACKGROUND_URL with a public HTTPS URL
+   pointing to shadowdark-background.png. */
+
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=Montserrat:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Pirata+One&display=swap');
+
+/*Alternative à JSL Blackletter (Titres gothiques)
+  font-family: 'Pirata One', cursive;*/
+/*Alternative à Old Newspaper Types (Sous-titres et citations)
+  font-family: 'IM Fell DW Pica', serif;*/  
+
+.charsheet {
+  background: #efefef;
+  padding: 0px;
+  min-width: 1920px;
+}
+
+.sheet-shadowdark-sheet {
+  width: 1920px;
+  margin: 0 auto;
+}
+
+.sheet-shadowdark-page {
+  position: relative;
+  width: 1920px;
+  height: 1236px;
+  background-image: url("https://github.com/Sparhawk-lab/Roll20/blob/main/Shadowdark/Character%20Sheet/shadowdark-character-sheet.png?raw=true");
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  background-size: 1920px 1236px;
+  background-color: white;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.sheet-overlay-field { /* Champs de saisie invisibles avec éléments de config partagés *//*visibles le temps de validation*/
+  position: absolute;
+  box-sizing: border-box;
+/*  margin: 0 !important;
+  padding: 2px 5px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0;
+  background: transparent !important;*/
+  color: #100 !important;
+  box-shadow: none !important;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.15;
+  z-index: 5;
+}
+
+.sheet-overlay-field:focus { /* Surlignage champ de saisie en cours */
+  background: rgba(0,0,0,0.08) !important;
+  outline: 1px solid rgba(0,0,0,0.50);
+}
+
+/* Définition des différentes catégories de police */
+.sheet-standard { font-size: 23px; font-weight: 600; }
+.sheet-level { font-size: 22px; font-weight: 700; text-align: center; }
+.sheet-xp { font-size: 20px; font-weight: 700; text-align: center; }
+.sheet-ability { font-size: 23px; font-weight: 700; text-align: center; padding: 0 !important; }
+.sheet-ability_mod { font-size: 22px; font-weight: 700; text-align: center; padding: 0 !important; }
+.sheet-big-number { font-size: 42px; font-weight: 700; text-align: center; }
+.sheet-coin { font-size: 17px; font-weight: 700; text-align: center; padding: 0 !important; }
+.sheet-gear { font-size: 16px; padding: 0 2px !important; }
+.sheet-multiline {
+  resize: none;
+  overflow-y: auto;
+  font-size: 17px;
+  line-height: 1.32;
+  white-space: pre-wrap;
+}
+
+.sheet-roll-hotspot { /* Zones cliquable cachées *//*visibles le temps de validation*/
+  position: absolute;
+  z-index: 10;
+/*  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  opacity: 0;*/
+  color: #011 !important;
+  cursor: pointer;
+}
+.sheet-roll-hotspot:before { content: "" !important; display: none !important; } /* Suppression de l'icône D20 automatique dans Roll20 */
+.sheet-roll-hotspot:hover { opacity: 0.08; background: #000 !important; } /* Voile au passage sur zone cliquable dans Roll20 */
+
+/* Custom chat roll template */
+.sheet-rolltemplate-shadowdark .sheet-template-card {
+  border: 2px solid #111;
+  background: #fff;
+  font-family: 'Montserrat', sans-serif;
+  color: #111;
+  min-width: 230px;
+}
+.sheet-rolltemplate-shadowdark .sheet-template-title {
+  background: #111;
+  color: #fff;
+  padding: 6px 9px;
+  font-family: 'IM Fell DW Pica', serif;
+  font-weight: 700;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+.sheet-rolltemplate-shadowdark .sheet-template-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 9px;
+  border-bottom: 2px solid #000;
+}
+.sheet-rolltemplate-shadowdark .sheet-template-roll {
+  text-align: center;
+  padding: 9px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
 
