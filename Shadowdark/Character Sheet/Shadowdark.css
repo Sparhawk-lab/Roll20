@@ -59,7 +59,7 @@
 
 /* Définition des différentes catégories de police */
 .sheet-standard { font-size: 23px; font-weight: 600; text-align: right; }
-.sheet-name { font-size: 28px; font-weight: 600; text-align: center; }
+.sheet-name { font-size: 28px; font-weight: 700; text-align: center; }
 .sheet-level { font-size: 28px; font-weight: 700; text-align: center; }
 .sheet-xp { font-size: 23px; font-weight: 700; text-align: center; }
 .sheet-ability { font-size: 23px; font-weight: 700; text-align: center; padding: 0 !important; }
