@@ -44,6 +44,7 @@
   border-radius: 0 !important;
   outline: 0;
   background: transparent !important;*/
+  background: rgba(0,0,255,0.25) !important;
   color: #100 !important;
   box-shadow: none !important;
   font-family: 'Montserrat', sans-serif;
@@ -82,6 +83,7 @@
   padding: 0 !important;
   margin: 0 !important;
   opacity: 0;*/
+  background: rgba(0,255,0,0.25) !important;
   color: #011 !important;
   cursor: pointer;
 }
